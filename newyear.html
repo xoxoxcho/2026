@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 Rania!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;700&family=Sacramento&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, 
+                #f8b7d8 0%, 
+                #d8b7f8 25%, 
+                #ffb7e4 50%, 
+                #e4b7ff 75%, 
+                #ffcce6 100%);
+            background-size: 400% 400%;
+            animation: gradientBG 20s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+            color: #5a2d5a;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Sparkle overlay */
+        .sparkle-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            background-image: 
+                radial-gradient(2px 2px at 20px 30px, rgba(255, 255, 255, 0.8), transparent),
+                radial-gradient(2px 2px at 40px 70px, rgba(255, 255, 255, 0.7), transparent),
+                radial-gradient(3px 3px at 60px 20px, rgba(255, 255, 255, 0.9), transparent),
+                radial-gradient(2px 2px at 80px 50px, rgba(255, 255, 255, 0.6), transparent),
+                radial-gradient(3px 3px at 90px 80px, rgba(255, 255, 255, 0.8), transparent);
+            background-size: 200px 200px;
+            animation: sparkle 4s infinite alternate;
+        }
+        
+        @keyframes sparkle {
+            0% { opacity: 0.3; }
+            100% { opacity: 0.7; }
+        }
+        
+        .message-container {
+            max-width: 900px;
+            width: 100%;
+            height: 700px;
+            background: linear-gradient(145deg, rgba(255, 240, 245, 0.95), rgba(255, 230, 250, 0.9));
+            border-radius: 35px;
+            box-shadow: 
+                0 25px 50px rgba(218, 112, 214, 0.4),
+                inset 0 0 50px rgba(255, 182, 193, 0.3),
+                0 0 60px rgba(255, 105, 180, 0.2);
+            overflow: hidden;
+            position: relative;
+            z-index: 2;
+            border: 2px solid rgba(255, 182, 193, 0.5);
+        }
+        
+        /* Floral border */
+        .floral-border {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 20 C60 15, 70 25, 65 35 C70 40, 65 50, 55 45 C50 55, 40 55, 35 45 C25 50, 20 40, 25 35 C20 25, 30 15, 40 20 C45 10, 55 10, 50 20 Z' fill='rgba(255,182,193,0.2)'/%3E%3C/svg%3E");
+            background-size: 80px;
+            opacity: 0.3;
+            z-index: 0;
+        }
+        
+        /* Page container */
+        .pages-container {
+            width: 300%;
+            height: 100%;
+            display: flex;
+            transition: transform 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        /* Individual pages */
+        .page {
+            width: 33.333%;
+            height: 100%;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Page backgrounds with girly patterns */
+        .page-1 {
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 182, 193, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(216, 191, 216, 0.3) 0%, transparent 50%),
+                linear-gradient(145deg, rgba(255, 240, 245, 0.9), rgba(255, 228, 225, 0.9));
+        }
+        
+        .page-2 {
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(221, 160, 221, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(255, 192, 203, 0.3) 0%, transparent 50%),
+                linear-gradient(145deg, rgba(255, 228, 225, 0.9), rgba(255, 240, 245, 0.9));
+        }
+        
+        .page-3 {
+            background: 
+                radial-gradient(circle at 40% 60%, rgba(238, 130, 238, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 60% 40%, rgba(255, 105, 180, 0.3) 0%, transparent 50%),
+                linear-gradient(145deg, rgba(255, 240, 245, 0.9), rgba(255, 228, 225, 0.9));
+        }
+        
+        /* Animated text background */
+        .text-bg {
+            position: absolute;
+            font-family: 'Sacramento', cursive;
+            font-size: 180px;
+            opacity: 0.08;
+            color: #d87093;
+            user-select: none;
+            z-index: 0;
+            animation: floatText 25s infinite linear;
+        }
+        
+        .text-bg-1 { top: -60px; left: -120px; animation-delay: 0s; }
+        .text-bg-2 { bottom: -60px; right: -120px; animation-delay: 8s; }
+        .text-bg-3 { top: 40%; left: -180px; animation-delay: 16s; }
+        
+        @keyframes floatText {
+            0% { transform: translateX(0) rotate(0deg); }
+            100% { transform: translateX(150px) rotate(8deg); }
+        }
+        
+        /* Content styling with girly fonts */
+        .content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 700px;
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5.5rem;
+            margin-bottom: 25px;
+            background: linear-gradient(45deg, #d87093, #da70d6, #ff69b4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 3px 3px 15px rgba(216, 112, 147, 0.2);
+            animation: glitter 3s infinite alternate;
+        }
+        
+        @keyframes glitter {
+            0% { filter: drop-shadow(0 0 5px rgba(255, 105, 180, 0.5)); }
+            100% { filter: drop-shadow(0 0 15px rgba(255, 105, 180, 0.8)); }
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 35px;
+            font-weight: 700;
+            color: #8a2be2;
+            text-shadow: 2px 2px 8px rgba(138, 43, 226, 0.2);
+            position: relative;
+            display: inline-block;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+            width: 50%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ff69b4, transparent);
+        }
+        
+        .main-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.7rem;
+            line-height: 1.9;
+            margin-bottom: 45px;
+            color: #8b008b;
+            text-shadow: 1px 1px 5px rgba(139, 0, 139, 0.1);
+            position: relative;
+            padding: 0 20px;
+        }
+        
+        .highlight {
+            color: #ff1493;
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(255, 20, 147, 0.3);
+            position: relative;
+        }
+        
+        .love-name {
+            font-family: 'Sacramento', cursive;
+            font-size: 3.5rem;
+            color: #c71585;
+            text-shadow: 0 0 15px rgba(199, 21, 133, 0.4);
+            display: inline-block;
+            transform: rotate(-3deg);
+            margin: 0 10px;
+        }
+        
+        /* Year 2026 styling */
+        .year-2026 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            background: linear-gradient(45deg, #ff69b4, #da70d6, #ba55d3);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+            margin: 0 15px;
+            animation: pulseYear 2s infinite alternate;
+        }
+        
+        @keyframes pulseYear {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+        
+        /* Button styling */
+        .btn-container {
+            margin-top: 40px;
+        }
+        
+        .next-btn {
+            background: linear-gradient(45deg, #ff69b4, #da70d6);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.4rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 1px;
+            box-shadow: 
+                0 10px 25px rgba(255, 105, 180, 0.5),
+                inset 0 0 15px rgba(255, 255, 255, 0.4);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Poppins', sans-serif;
+            z-index: 10;
+        }
+        
+        .next-btn:hover {
+            transform: translateY(-7px) scale(1.05);
+            box-shadow: 
+                0 15px 35px rgba(255, 105, 180, 0.7),
+                inset 0 0 20px rgba(255, 255, 255, 0.5);
+            letter-spacing: 2px;
+        }
+        
+        .next-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: 0.8s;
+        }
+        
+        .next-btn:hover::before {
+            left: 100%;
+        }
+        
+        /* Page indicators */
+        .page-indicators {
+            position: absolute;
+            bottom: 30px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 100;
+        }
+        
+        .indicator {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: rgba(255, 182, 193, 0.6);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            position: relative;
+            border: 2px solid rgba(255, 105, 180, 0.3);
+        }
+        
+        .indicator.active {
+            background-color: #ff69b4;
+            transform: scale(1.4);
+            box-shadow: 0 0 15px #ff69b4;
+        }
+        
+        .indicator::after {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 105, 180, 0.3);
+            animation: pulseIndicator 2s infinite;
+        }
+        
+        @keyframes pulseIndicator {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0.5; }
+        }
+        
+        /* Girly floating elements */
+        .girly-element {
+            position: absolute;
+            z-index: 1;
+            font-size: 40px;
+            opacity: 0.8;
+            animation: girlyFloat 8s ease-in-out infinite;
+            filter: drop-shadow(0 0 5px rgba(255, 105, 180, 0.5));
+        }
+        
+        .girly-element:nth-child(1) { top: 12%; left: 8%; animation-delay: 0s; }
+        .girly-element:nth-child(2) { top: 18%; right: 12%; animation-delay: 1.5s; }
+        .girly-element:nth-child(3) { bottom: 25%; left: 10%; animation-delay: 3s; }
+        .girly-element:nth-child(4) { bottom: 15%; right: 8%; animation-delay: 4.5s; }
+        .girly-element:nth-child(5) { top: 45%; left: 3%; animation-delay: 6s; }
+        
+        @keyframes girlyFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-25px) rotate(10deg); }
+            50% { transform: translateY(-10px) rotate(-5deg); }
+            75% { transform: translateY(-20px) rotate(5deg); }
+        }
+        
+        /* Heart trail effect */
+        .heart-trail {
+            position: absolute;
+            font-size: 24px;
+            color: #ff69b4;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 950px) {
+            .message-container {
+                height: 600px;
+            }
+            
+            h1 {
+                font-size: 4.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .main-text {
+                font-size: 1.5rem;
+            }
+            
+            .love-name {
+                font-size: 3rem;
+            }
+            
+            .year-2026 {
+                font-size: 3.5rem;
+            }
+            
+            .page {
+                padding: 40px;
+            }
+        }
+        
+        @media (max-width: 700px) {
+            .message-container {
+                height: 500px;
+            }
+            
+            h1 {
+                font-size: 3.5rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+            
+            .main-text {
+                font-size: 1.3rem;
+            }
+            
+            .love-name {
+                font-size: 2.5rem;
+            }
+            
+            .year-2026 {
+                font-size: 2.8rem;
+            }
+            
+            .next-btn {
+                padding: 15px 35px;
+                font-size: 1.2rem;
+            }
+            
+            .girly-element {
+                font-size: 30px;
+            }
+        }
+        
+        @media (max-width: 500px) {
+            .message-container {
+                height: 450px;
+                border-radius: 25px;
+            }
+            
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 1.4rem;
+            }
+            
+            .main-text {
+                font-size: 1.1rem;
+                line-height: 1.6;
+            }
+            
+            .love-name {
+                font-size: 2rem;
+            }
+            
+            .year-2026 {
+                font-size: 2.2rem;
+            }
+            
+            .page {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Sparkle overlay -->
+    <div class="sparkle-overlay"></div>
+    
+    <div class="message-container">
+        <!-- Floral border -->
+        <div class="floral-border"></div>
+        
+        <!-- Girly floating elements -->
+        <div class="girly-element">💖</div>
+        <div class="girly-element">🎀</div>
+        <div class="girly-element">🌸</div>
+        <div class="girly-element">💕</div>
+        <div class="girly-element">✨</div>
+        
+        <!-- Pages container -->
+        <div class="pages-container" id="pagesContainer">
+            <!-- Page 1 - Happy New Year 2026 -->
+            <div class="page page-1">
+                <div class="text-bg text-bg-1">2026</div>
+                <div class="text-bg text-bg-2">Happy</div>
+                <div class="text-bg text-bg-3">New Year</div>
+                
+                <div class="content">
+                    <h1>Happy New Year</h1>
+                    <h2>Welcome to <span class="year-2026">2026</span>, My Love</h2>
+                    <div class="main-text">
+                        As we welcome this beautiful new year together,<br>
+                        I want you to know how incredibly blessed I feel<br>
+                        to have you by my side. This year will be magical<br>
+                        because I'm sharing every moment with you.
+                    </div>
+                    
+                    <div class="btn-container">
+                        <button class="next-btn" onclick="nextPage()">
+                            Begin Our Story <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Page 2 - Love for Rania -->
+            <div class="page page-2">
+                <div class="text-bg text-bg-1">Love</div>
+                <div class="text-bg text-bg-2">Rania</div>
+                <div class="text-bg text-bg-3">Forever</div>
+                
+                <div class="content">
+                    <h1>My Beautiful <span class="love-name">Rania</span></h1>
+                    <h2>You Are My Greatest Joy</h2>
+                    <div class="main-text">
+                        Your laughter is my favorite melody,<br>
+                        your love is my safest haven.<br>
+                        In <span class="year-2026">2026</span>, I promise to cherish you more each day,<br>
+                        to be your strongest supporter, and to fill our lives<br>
+                        with endless love and beautiful memories.
+                    </div>
+                    
+                    <div class="btn-container">
+                        <button class="next-btn" onclick="nextPage()">
+                            Continue to Forever <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Page 3 - Together Forever 2026 -->
+            <div class="page page-3">
+                <div class="text-bg text-bg-1">Together</div>
+                <div class="text-bg text-bg-2">Always</div>
+                <div class="text-bg text-bg-3">Eternity</div>
+                
+                <div class="content">
+                    <h1>Together Forever</h1>
+                    <h2>Our Journey in <span class="year-2026">2026</span></h2>
+                    <div class="main-text">
+                        Hand in hand, we step into this bright new year,<br>
+                        ready for every adventure, every laugh, every dream.<br>
+                        May <span class="highlight">2026</span> bring us closer than ever,<br>
+                        fill our hearts with boundless happiness,<br>
+                        and make our love story even more beautiful.
+                    </div>
+                    
+                    <div class="btn-container">
+                        <button class="next-btn" onclick="firstPage()">
+                            <i class="fas fa-redo"></i> Start Again with Love
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Page indicators -->
+        <div class="page-indicators">
+            <div class="indicator active" onclick="goToPage(0)"></div>
+            <div class="indicator" onclick="goToPage(1)"></div>
+            <div class="indicator" onclick="goToPage(2)"></div>
+        </div>
+    </div>
+
+    <script>
+        let currentPage = 0;
+        const totalPages = 3;
+        const pagesContainer = document.getElementById('pagesContainer');
+        const indicators = document.querySelectorAll('.indicator');
+        
+        // Function to go to next page
+        function nextPage() {
+            if (currentPage < totalPages - 1) {
+                currentPage++;
+                updatePage();
+                createHeartTrail();
+            }
+        }
+        
+        // Function to go to first page
+        function firstPage() {
+            currentPage = 0;
+            updatePage();
+            createHeartExplosion();
+        }
+        
+        // Function to go to specific page
+        function goToPage(pageIndex) {
+            currentPage = pageIndex;
+            updatePage();
+            createHeartTrail();
+        }
+        
+        // Update page display and indicators
+        function updatePage() {
+            // Move pages container
+            pagesContainer.style.transform = `translateX(-${currentPage * 33.333}%)`;
+            
+            // Update indicators
+            indicators.forEach((indicator, index) => {
+                if (index === currentPage) {
+                    indicator.classList.add('active');
+                } else {
+                    indicator.classList.remove('active');
+                }
+            });
+            
+            // Add floating hearts effect on page transitions
+            if (currentPage === 1 || currentPage === 2) {
+                createFloatingHearts();
+            }
+        }
+        
+        // Create floating hearts effect
+        function createFloatingHearts() {
+            const container = document.querySelector('.message-container');
+            const hearts = ['💖', '💕', '💗', '💓', '💞'];
+            
+            for (let i = 0; i < 15; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.position = 'absolute';
+                heart.style.fontSize = Math.random() * 25 + 20 + 'px';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.top = '100%';
+                heart.style.opacity = '0.8';
+                heart.style.zIndex = '5';
+                heart.style.color = ['#ff69b4', '#da70d6', '#ff1493', '#c71585', '#db7093'][Math.floor(Math.random() * 5)];
+                heart.style.animation = `floatUp ${Math.random() * 3 + 3}s ease-in forwards`;
+                
+                // Add animation
+                const style = document.createElement('style');
+                style.textContent = `
+                    @keyframes floatUp {
+                        0% { transform: translateY(0) rotate(0deg); opacity: 0.8; }
+                        100% { transform: translateY(-${Math.random() * 300 + 400}px) rotate(${Math.random() * 360}deg); opacity: 0; }
+                    }
+                `;
+                document.head.appendChild(style);
+                
+                container.appendChild(heart);
+                
+                // Remove heart after animation
+                setTimeout(() => {
+                    heart.remove();
+                    style.remove();
+                }, 4000);
+            }
+        }
+        
+        // Create heart trail effect on button click
+        function createHeartTrail() {
+            const buttons = document.querySelectorAll('.next-btn');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    for (let i = 0; i < 8; i++) {
+                        setTimeout(() => {
+                            const heart = document.createElement('div');
+                            heart.className = 'heart-trail';
+                            heart.innerHTML = '💖';
+                            heart.style.left = e.clientX + Math.random() * 40 - 20 + 'px';
+                            heart.style.top = e.clientY + Math.random() * 40 - 20 + 'px';
+                            heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+                            
+                            document.body.appendChild(heart);
+                            
+                            // Animate heart
+                            setTimeout(() => {
+                                heart.style.transition = 'all 1s ease';
+                                heart.style.transform = `translate(${Math.random() * 100 - 50}px, ${Math.random() * 100 - 150}px) rotate(${Math.random() * 360}deg)`;
+                                heart.style.opacity = '0';
+                                
+                                // Remove heart after animation
+                                setTimeout(() => {
+                                    heart.remove();
+                                }, 1000);
+                            }, 10);
+                        }, i * 100);
+                    }
+                });
+            });
+        }
+        
+        // Create heart explosion on "Start Again"
+        function createHeartExplosion() {
+            const container = document.querySelector('.message-container');
+            const hearts = ['💖', '💕', '💗', '💓', '💞', '🌸', '🎀'];
+            
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                    heart.style.position = 'absolute';
+                    heart.style.fontSize = Math.random() * 30 + 25 + 'px';
+                    heart.style.left = '50%';
+                    heart.style.top = '50%';
+                    heart.style.opacity = '0.9';
+                    heart.style.zIndex = '1000';
+                    heart.style.color = ['#ff69b4', '#da70d6', '#ff1493', '#c71585'][Math.floor(Math.random() * 4)];
+                    heart.style.transform = 'translate(-50%, -50%)';
+                    heart.style.animation = `explode ${Math.random() * 1.5 + 1}s ease-out forwards`;
+                    
+                    // Add explosion animation
+                    const style = document.createElement('style');
+                    style.textContent = `
+                        @keyframes explode {
+                            0% { transform: translate(-50%, -50%) scale(0); opacity: 1; }
+                            100% { 
+                                transform: translate(${Math.random() * 400 - 200}px, ${Math.random() * 400 - 200}px) scale(1); 
+                                opacity: 0; 
+                            }
+                        }
+                    `;
+                    document.head.appendChild(style);
+                    
+                    container.appendChild(heart);
+                    
+                    // Remove heart after animation
+                    setTimeout(() => {
+                        heart.remove();
+                        style.remove();
+                    }, 2000);
+                }, i * 50);
+            }
+        }
+        
+        // Initialize heart trail effect
+        document.addEventListener('DOMContentLoaded', function() {
+            createHeartTrail();
+            
+            // Add some random sparkles
+            setInterval(() => {
+                const sparkle = document.createElement('div');
+                sparkle.style.position = 'fixed';
+                sparkle.style.width = '4px';
+                sparkle.style.height = '4px';
+                sparkle.style.background = 'rgba(255, 255, 255, 0.9)';
+                sparkle.style.borderRadius = '50%';
+                sparkle.style.left = Math.random() * 100 + 'vw';
+                sparkle.style.top = Math.random() * 100 + 'vh';
+                sparkle.style.boxShadow = '0 0 10px 2px white';
+                sparkle.style.zIndex = '1';
+                sparkle.style.animation = 'sparkleFade 1.5s ease-out forwards';
+                
+                const style = document.createElement('style');
+                style.textContent = `
+                    @keyframes sparkleFade {
+                        0% { transform: scale(0); opacity: 1; }
+                        100% { transform: scale(1); opacity: 0; }
+                    }
+                `;
+                document.head.appendChild(style);
+                
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    sparkle.remove();
+                    style.remove();
+                }, 1500);
+            }, 300);
+        });
+    </script>
+</body>
+</html>
